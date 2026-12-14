@@ -2,8 +2,8 @@ name: main
 
 on:
   push:
-    tags-ignore:
-      - '*'
+    branches:
+      - '**'
 
 jobs:
   notify:
